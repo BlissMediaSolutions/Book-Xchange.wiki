@@ -1,0 +1,13 @@
+Project Vision: The Book Xchange
+
+1.	Executive Summary
+2.	Problem: 
+3.	Initial architecture: 
+4.	Scope/initial requirements: 
+5.	Cost estimation & Funding strategy:
+6.	Release plan:
+7.	Risks:
+8.	Assumptions:
+9.	Software development process:
+10.	Other project details 
+* Communication plans:

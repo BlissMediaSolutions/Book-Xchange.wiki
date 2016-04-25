@@ -1,1 +1,3 @@
-https://github.com/BlissMediaSolutions/Book-Xchange/wiki/Project-Vision[Project Vision: The Book Xchange]
+The Book Xchange
+
+https://github.com/BlissMediaSolutions/Book-Xchange/wiki/Project-Vision[1) Project Vision]

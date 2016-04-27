@@ -1,0 +1,14 @@
+The driving architecture approach on the project is to produce a system which is client agnostic, thus meaning the end-user client could be using Windows, OSX, Linux, Android or iOS for accessing the system, & functionality would all be the same or work the same.  (Small screen devices running either Android or iOS would need the site to be optimized for the screen size, so the layout would somewhat change in this scenario).
+
+The main platform itself, would run a Linux based Operating System, so it could be capable of running on x86 or ARM based Hardware, again continuing the platform agnostic approach.
+The Webserver would be implemented on either Apache or Nginx, with these being chosen for their wide spread use in powering websites, reliability, and low resource overheads when comparing to options such as Microsoft IIS.
+IIS itself was ruled out, due to its ability to only run on a Microsoft OS, which would then also have to include the cost of licensing the platform, and Microsoft OS platforms not being known for reliability or high figure uptimes for web platforms.
+
+The Database platform would recommend to be either MySQL or MariaDB, in essence as that’s what the site is being programmed for, though PostgresSQL could be additional possibility if the client expressly wanted to use it.  Again here, we ruled out MS SQL Server, for reasons somewhat identical to the considerations given when not choosing IIS as a web platform.
+
+The site or platform itself, would be powered by a HTML, CSS & Javascript front-end (client side), and PHP & SQL back-end (Web Server), with communication between the front-end & back-end powered by AJAX/JSON.
+This approach was specifically chosen, as a Java developed system would experience limited support on iOS devices.  While Oracle ADF Mobile can work around the issue of Java on iOS, implications may still exist as to ADF with old versions of iOS & questions of potentially licensing costs to use it as a development platform.  Additionally, as the team has no experience with Oracle ADF Mobile, this was decided against.
+
+In essence, the driving architecture approach, is to produce a stable & reliable platform, which is cross-platform, client agnostic, with minimal or no licensing costs involved for the systems being used.  It’s believed that with these factors in mind, heavy use of Open Source, community driven mature developed platforms is the best approach.
+
+We believe the strong approach to Open Source here, are within the University’s (stakeholder’s) belief or ideals, and will make the platform more agile for future expansion of functionality.

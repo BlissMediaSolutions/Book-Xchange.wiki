@@ -9,3 +9,11 @@ Book Xchange will not provide an independent transaction service for the sale of
 
 ### Stakeholder Goals:
 Increase accessibility of textbooks by creating a new communication medium for second-hand textbook sales. Increasing accessibility of textbooks gives students the resources they need to be successful in their studies, benefitting the university by increasing its attraction to potential students.
+
+_Case Diagram:_
+
+![](https://github.com/BlissMediaSolutions/Book-Xchange/blob/master/resources/case%20diagram.PNG)
+
+_Flow Chart:_
+
+![](https://github.com/BlissMediaSolutions/Book-Xchange/blob/master/resources/flow%20chart.PNG)

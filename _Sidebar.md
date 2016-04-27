@@ -1,9 +1,10 @@
-![](http://4.bp.blogspot.com/-Rgrz7JZECzY/UrFknjYHd9I/AAAAAAAAAUE/AZu1Z56SZ0c/s200/book_exchange.gif)
+![](https://github.com/BlissMediaSolutions/Book-Xchange/blob/master/resources/logo2.gif)
 The Book Xchange
 ===============
 
 - [[Home]] 
 - [[Project Vision]]
+
 ***
 - [[Executive Summary]]
 - [[Problem]]

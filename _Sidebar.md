@@ -9,7 +9,7 @@ The Book Xchange
 - [[Executive Summary]]
 - [[Problem]]
 - [[Initial architecture]]
-- [[Scope/initial requirements]]
+- [[Scope, initial requirements]]
 - [[Cost estimation & Funding strategy]]
 - [[Release plan]]
 - [[Risks]]

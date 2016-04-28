@@ -1,4 +1,4 @@
-![](https://github.com/BlissMediaSolutions/Book-Xchange/blob/master/resources/logo2.gif)
+[[/resources/logo2.gif]]
 The Book Xchange
 ===============
 

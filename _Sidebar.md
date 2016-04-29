@@ -16,6 +16,9 @@ The Book Xchange
    * [[Assumptions]]
    * [[Software development process]]
    * [[Communication plans]]
+
+***
+
 - [[File Listing & Descriptions]]
 - [[Assets]]
 - [[Wire Frame diagrams]]

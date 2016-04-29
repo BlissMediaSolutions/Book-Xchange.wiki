@@ -1,4 +1,4 @@
-Development and Testing of the project will be done on a TurnKey LAMP Stack Virtual Appliance.  Below are the instructions for setting this up
+Development and Testing of the project will be done on a TurnKey LAMP Stack Virtual Appliance.  This Virtual Appliance is a Debian OS, with Apache, MySQL & PHP preinstalled.  Below are the instructions for setting this up
 
 ##### - Note: This assumes familiarity & understanding with either VMware ESXi/Workstation/Player or Oracle Virtual Box.
 

@@ -3,17 +3,19 @@ The Book Xchange
 ===============
 
 - [[Home]] 
+- [[Team and title Details]]
+- [[Project Vision Board]]
 - **Project Vision >>**
-
-***
-- [[Executive Summary]]
-- [[Problem]]
-- [[Initial architecture]]
-- [[Scope, initial requirements]]
-- [[Cost estimation & Funding strategy]]
-- [[Release plan]]
-- [[Risks]]
-- [[Assumptions]]
-- [[Software development process]]
-- **Other project details >>**
-* [[Communication plans]]
+   * [[Executive Summary]]
+   * [[Problem]]
+   * [[Initial architecture]]
+   * [[Scope, initial requirements]]
+   * [[Cost estimation & Funding strategy]]
+   * [[Release plan]]
+   * [[Risks]]
+   * [[Assumptions]]
+   * [[Software development process]]
+   * [[Communication plans]]
+- [[File Listing & Descriptions]]
+- [[Assets]]
+- [[Wire Frame diagrams]]

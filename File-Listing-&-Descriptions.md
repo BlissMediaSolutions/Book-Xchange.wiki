@@ -1,4 +1,4 @@
-### file Listing for Book-Xchange:
+Below is the folder & file listing for the project, with a description of what each file does.
 
 #####/css
 * bootstrap.css
@@ -7,7 +7,8 @@
 
 
 ##### /database
-* book.sql - SQL script for creating the database, tables, fields & relationships.  (designed for MySQL / MariaDD)
+* book.sql  
+  SQL script for creating the database, tables, fields & relationships.  (designed for MySQL / MariaDD)
 
 ##### /fonts
 
@@ -16,8 +17,11 @@
 
 
 ##### /php
-* book.php
-* dbase.php
+* book.php    
+  Create's the Book Class object
+* dbase.php    
+  Creates the Dbase Class,  performs all database queries.  Inhertied by Book & Student Classes.
 * register.php
-* settings.php
+* settings.php     
+  The basic database connection variables. (Host, User, Password & Database)
 * student.php

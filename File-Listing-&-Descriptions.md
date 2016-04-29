@@ -7,7 +7,7 @@
 
 
 ##### /database
-* book.sql
+* book.sql - SQL script for creating the database, tables, fields & relationships.  (designed for MySQL / MariaDD)
 
 ##### /fonts
 

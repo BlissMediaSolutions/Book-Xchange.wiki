@@ -12,8 +12,8 @@ Increase accessibility of textbooks by creating a new communication medium for s
 
 _Case Diagram:_
 
-![](https://github.com/BlissMediaSolutions/Book-Xchange/blob/master/resources/case%20diagram.PNG)
+[[/resources/case diagram.PNG]]
 
 _Flow Chart:_
 
-![](https://github.com/BlissMediaSolutions/Book-Xchange/blob/master/resources/flow%20chart.PNG)
+[[/resources/flow chart.PNG]]

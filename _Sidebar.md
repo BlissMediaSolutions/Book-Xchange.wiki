@@ -4,7 +4,7 @@ The Book Xchange
 
 - [[Home]] 
 - [[Team and title Details]]
-- [[Project Vision Board]]
+- [[Vision Board]]
 - **Project Vision >>**
    * [[Executive Summary]]
    * [[Problem]]

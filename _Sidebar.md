@@ -15,6 +15,7 @@ The Book Xchange
    * [[Risks]]
    * [[Assumptions]]
    * [[Software development process]]
+      - [[Setting up a LAMP Stack for Development]]
    * [[Communication plans]]
 
 ***

@@ -2,4 +2,4 @@ The cost of the project must take into account the various roles that team membe
 
 Team meetings and alike will be accounted for in each team member's estimated contributions.
 
-![](https://github.com/BlissMediaSolutions/Book-Xchange/blob/master/resources/cost%20(table).PNG)
+[[/resources/cost (table).PNG]]

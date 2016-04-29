@@ -15,7 +15,6 @@ The Book Xchange
    * [[Risks]]
    * [[Assumptions]]
    * [[Software development process]]
-      - [[Setting up a LAMP Stack for Development]]
    * [[Communication plans]]
 
 ***
@@ -23,3 +22,4 @@ The Book Xchange
 - [[File Listing & Descriptions]]
 - [[Assets]]
 - [[Wire Frame diagrams]]
+- [[Setting up a LAMP Stack for Development]]

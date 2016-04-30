@@ -1,4 +1,16 @@
-Below is the folder & file listing for the project, with a description of what each file does.
+##### Below is the folder & file listing for the project, with a description of what each file does.
+  
+###
+* account.html
+* buy.html
+* index.html
+* license.md   
+  The license under which the code is made available. (GPL2)
+* login.html
+* ReadMe.md   
+  ReadMe file for the Project's Repo on GitHub
+* register.html
+* sell.html
 
 #####/css
 * bootstrap.css

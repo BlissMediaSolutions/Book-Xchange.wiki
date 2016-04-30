@@ -24,10 +24,10 @@ Note:  this assumes your using an Ethernet Cable, as it *may* not have Wireless 
 
 7)	On the First Running Screen, it should present you with the IP addresses & ports to access different components – take note of these.  We will mainly be utilizing the Web, Web Shell & SSH/SFTP in our usage of TurnKey.
 
-[[/resources/VM turnKey.jpg]]
+[[/resources/VM TurnKey.jpg]]
   
 8)	Now open a Web Browser on your Host OS, and type in the IP Address given for ‘Web’ (see image above) and you should be presented with a landing page for the TurnKey LAMP appliance you’ve setup.  Click on the “Web Shell” icon.
   
-[[/resources/Browser TurnkKey Lamp.jpg]]
+[[/resources/Browser TurnKey Lamp.jpg]]
   
 9)	As the TurnKey Appliance uses ‘Self Signed’ certificates, your web browser will report the LAMP Appliance as being an ‘Unsafe Site’ (see image below).  Ignore these warnings, and continue to access the site.

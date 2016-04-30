@@ -1,4 +1,4 @@
-![](http://image.unijobs.com.au/employer/profilebackground/employer-100017.png)
+[[/resources/Swinburne logo bar.png]]
 ##
 ##  
 [[/resources/logo1.jpg]]

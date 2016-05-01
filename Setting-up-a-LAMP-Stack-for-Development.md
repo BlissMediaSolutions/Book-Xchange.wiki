@@ -43,10 +43,10 @@ At this stage, our TurnKey Appliance is actually just a Virtual Machine, with a 
    
 12)	We now want to install Sudo for Debian, to assist with installing additional packages & frameworks.  At the cursor type `apt-get install sudo` and hit enter.
    
-13)	We should now be ready to install the PHPUnit Framework.  At the Bash cursor, type:
+13)	We should now be ready to install the PHPUnit Framework.  At the Bash cursor, type:   
 `wget https://phar.phpunit.de/phpunit.phar` then hit enter     
 `chmod +x phpunit.phar` then hit enter   
-`sudo mv phpunit.phar /usr/local/bin/phpunit` then it enter   
+`sudo mv phpunit.phar /usr/local/bin/phpunit` then hit enter   
    
 14)	Now go back to your Virtualization Software and access the TurnKey Configuration Console.
 Click on ‘Advanced Menu’ on the bottom, then select Reboot.

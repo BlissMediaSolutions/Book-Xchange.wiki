@@ -2,8 +2,8 @@ Development and Testing of the project will be done on a TurnKey LAMP Stack Virt
 
 ##### - Note: This assumes familiarity & understanding with either VMware ESXi/Workstation/Player or Oracle Virtual Box.
 
-1)	Firstly download the TurnKey LAMP Appliance (ova file) from here;
-https://www.turnkeylinux.org/download?file=turnkey-lamp-14.0-jessie-amd64.ova
+1)	Firstly download the TurnKey LAMP Appliance (ova file) from here;   
+https://www.turnkeylinux.org/download?file=turnkey-lamp-14.0-jessie-amd64.ova   
 (this should be supported/compatible with VMWare or VirtualBox)
 
 As this is a ‘Virtual Appliance’, you just need to ‘Open’ it (the Debain OS is preinstalled), with your Virtualization software.
@@ -41,7 +41,8 @@ Note:  this assumes your using an Ethernet Cable, as it *may* not have Wireless 
 11)	Firstly we’ll install Security Updates.  So at the cursor type `turnkey-install-security-updates` – this may take several minutes to complete.
 At this stage, our TurnKey Appliance is actually just a Virtual Machine, with a minimal install of Debian Linux, Appache, MySQL and PHP all installed.  But it lacks additional frameworks for PHP – like PHPUnit & PHPMyAdmin.  Additionally, as this is a ‘minimal’ Debian install, it lacks Sudo and other tools commonly found in Linux distro’s.
    
-12)	We now want to install Sudo for Debian, to assist with installing additional packages & frameworks.  At the cursor type `apt-get install sudo` and hit enter.
+12)	We now want to install Sudo for Debian, to assist with installing additional packages & frameworks.  At the cursor type:   
+`apt-get install sudo` and hit enter.
    
 13)	We should now be ready to install the PHPUnit Framework.  At the Bash cursor, type:   
 `wget https://phar.phpunit.de/phpunit.phar` then hit enter     
@@ -49,5 +50,37 @@ At this stage, our TurnKey Appliance is actually just a Virtual Machine, with a 
 `sudo mv phpunit.phar /usr/local/bin/phpunit` then hit enter   
    
 14)	Now go back to your Virtualization Software and access the TurnKey Configuration Console.
-Click on ‘Advanced Menu’ on the bottom, then select Reboot.
+Click on ‘Advanced Menu’ on the bottom, then select Reboot.   
+   
+[[resources/VM Console.jpg]]
+   
+15)	Once the Virtual Appliance has rebooted, go back to the Web browser on your Host OS, and reload the web page for the Virtual Appliance, and you should be presented with the login screen in Bash.  Once again, login as Root.
+At the cursor type:    
+`phpunit --version` and hit enter   
+Then type `php -v` and hit enter.   
+If everything worked correctly, you should now have been informed of the PHPUnit version installed & the PHP version installed (as re image below).   
+   
+[[resources/PHP version.jpg]]   
+   
+16)	We’ll now install PHPMyAdmin to make access to MySQL easier to handle;  At the Bash cursor type:   
+`sudo apt-get install phpmyadmin` and hit enter.   
+* Select Apache2 for the server   
+* Choose YES when asked about whether to Configure the database for phpmyadmin with dbconfig-common   
+* Enter your MySQL password when prompted   
+* Enter the password that you want to use to log into phpmyadmin   
+      
+17)	After the installation is completed, we will need to add PHPMyAdmin to the Apache configuration.   At the Bash cursor type:   `sudo nano /etc/apache2/apache2.conf`.   
+   
+[[resources/Sudo Nano.jpg]]   
+   
+18)	Now you will have the Apache configuration file open, search thru till you find the listings for _Includes_, and type:   
+`Include /etc/phpmyadmin/apache.conf` then press Ctrl-X, to save and quit nano.   
+
+19)	Now restart the Apache service.  At the Bash Cursor type `sudo service apache2 restart` and hit enter.
+   
+20)	To access PHPMyAdmin, with your web browser, just go to the IP Address of your LAMP Stack followed by phpmyadmin;    `http://192.168.x.x/phpmyadmin`   
+  - [ ] Username = root     
+  - [ ] Password = ……………… _(the password you entered)_       
+   
+[[resources/PHPMyAdmin.jpg]]
 

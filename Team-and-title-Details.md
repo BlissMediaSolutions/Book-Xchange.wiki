@@ -4,12 +4,10 @@ The Book Xchange (also written as 'Book Exchange') is a web based platform desig
 The Team Members for this project are as follows;
 * Danielle Walker (1060325)
 * Terry Lewis (9998373)
-* Christian Fulgueras (9713417)
 * Kushani Liyanage (100056391)
    
    
 For the purpose of this project, the Team Members role's are as follows;
 * Project Owner: Kushani Liyanage
-* Team Leader/Architect/Developer: Danielle Walker
-* Developer: Terry Lewis
-* Developer: Christian Fulgueras
+* Team Leader/Architect/Back-End Developer: Danielle Walker
+* Front-End Developer: Terry Lewis

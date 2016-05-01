@@ -31,3 +31,23 @@ Note:  this assumes your using an Ethernet Cable, as it *may* not have Wireless 
 [[/resources/Browser TurnKey Lamp.jpg]]
   
 9)	As the TurnKey Appliance uses ‘Self Signed’ certificates, your web browser will report the LAMP Appliance as being an ‘Unsafe Site’ (see image below).  Ignore these warnings, and continue to access the site.
+  
+[[resources/Not Private.jpg]]
+   
+[[resources/Bash login.jpg]]
+   
+10)	Now we’ll log into LAMP – the Username is “root”, while the password will be what you entered during the initial install.   Once you’ve logged into LAMP, you’ll be using Bash, and we can now enter commands to complete the install/configuration of our appliance.
+   
+11)	Firstly we’ll install Security Updates.  So at the cursor type `turnkey-install-security-updates` – this may take several minutes to complete.
+At this stage, our TurnKey Appliance is actually just a Virtual Machine, with a minimal install of Debian Linux, Appache, MySQL and PHP all installed.  But it lacks additional frameworks for PHP – like PHPUnit & PHPMyAdmin.  Additionally, as this is a ‘minimal’ Debian install, it lacks Sudo and other tools commonly found in Linux distro’s.
+   
+12)	We now want to install Sudo for Debian, to assist with installing additional packages & frameworks.  At the cursor type `apt-get install sudo` and hit enter.
+   
+13)	We should now be ready to install the PHPUnit Framework.  At the Bash cursor, type:
+`wget https://phar.phpunit.de/phpunit.phar` then hit enter
+`chmod +x phpunit.phar` then hit enter
+`sudo mv phpunit.phar /usr/local/bin/phpunit` then it enter
+   
+14)	Now go back to your Virtualization Software and access the TurnKey Configuration Console.
+Click on ‘Advanced Menu’ on the bottom, then select Reboot.
+

@@ -1,15 +1,11 @@
 **Login page**
 ***
 
-[[/resources/W - Login.PNG]]
-**Register page**
+[[/resources/W - Log In.PNG]]
+**Sign up page**
 ***
 
-[[/resources/W - Register.PNG]]
-**Account summary page**
-***
-
-[[/resources/W - Account summary.PNG]]
+[[/resources/W - Sign Up.PNG]]
 **Change - Account summary page**
 ***
 

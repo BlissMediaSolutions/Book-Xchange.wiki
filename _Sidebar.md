@@ -21,5 +21,7 @@ The Book Xchange
 
 - [[File Listing & Descriptions]]
 - [[Assets]]
+- [[Technology Stack Diagram]]
+- [[MVC (Model View Controller) Diagram]]
 - [[Wire Frame diagrams]]
 - [[Setting up a LAMP Stack for Development]]

@@ -26,4 +26,5 @@ The Book Xchange
 - [[MVC (Model View Controller) Diagram]]
 - [[Wire Frame diagrams]]
 - [[UML Diagrams]]
+- [[Development Timeline / Gantt Chart]]
 - [[Setting up a LAMP Stack for Development]]

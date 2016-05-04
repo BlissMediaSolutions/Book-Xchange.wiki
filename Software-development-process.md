@@ -2,7 +2,7 @@ The Software will be developed using an Agile development approach.  Other devel
 
 The software and platform will be developed with an ‘MVC’ Architecture approach to it - MVC stands for Model, View, Controller.  The ‘View’ represents the Front-End, which users see & interact with, which will be developed in HTML, CSS & javascript.  For the purpose of this project, we more commonly refer to the ‘View’ as the “Front End”.  The ‘Controller’, which represents the Back-End or the Web Server will be PHP and SQL code, and XSLT/XPath if we see the need.  Finally, the ‘Model’ represents the actual Database itself, and the queries in SQL performed on this.
 
-[[/resources/mvc.jpg]]
+[[/resources/MVC 20160503.jpg]]
 
 The software development process will utilize GitHub, for a distributed, version control system.  All developers will be expected to be familiar with using this, & to commit all their work & changes to the project’s repo.  It was a decided that a distributed version control system would be better (over a centralised version control system like Subversion or CVS), as developers would be working from many different locations (on Uni campus, from home etc), while also possibly using different machines in different locations.
 

@@ -15,6 +15,7 @@ The Book Xchange
    * [[Risks]]
    * [[Assumptions]]
    * [[Software development process]]
+   * [[Team Makeup / Resourcing Plan]]
    * [[Communication plans]]
 
 ***

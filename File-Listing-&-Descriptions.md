@@ -26,7 +26,12 @@
 
 
 ##### /js
-
+* angular.min.js, AngularJS framework.
+* book.js, Book controller, handles book functionality, adding, reading, searching.
+* bootstrap.min.js, BootStrap framework functions.
+* html5shiv.js, support for older versions of IE.
+* jquery.min.js, jQuery functions.
+* user.js, User controller, handles login and user functionality, registration, login and logout.
 
 ##### /php
 * book.php    

@@ -9,9 +9,9 @@ If your unsure of your current folder at any time, just type: `ls -al`
 Once in the Web Site folder, you need to simply run;   
 `phpunit tests/StudentTest` where StudentTest is the name of your Test Unit Class.   
    
-If your Unit test fails, then you would expect to see something like this.  Note: if any tests fails PHPUnit will stop executing and not finish performing all the tests.
-[[resources/PHP UnitTest.jpg]]
+If your Unit test fails, then you would expect to see something like this.  Note: if any tests fails, then PHPUnit will stop executing and not finish running thru all the tests.
+[[resources/Unit Test Student failed.jpg]]
    
 If your Unit tests complete successfully, then you would expect to see something like this;
-[[resources/PHP UnitTest Pass.jpg]]
+[[resources/Unit Test Student Passed.jpg]]
 

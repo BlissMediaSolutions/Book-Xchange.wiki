@@ -26,7 +26,12 @@
 
 
 ##### /js
-
+* angular.min.js, AngularJS framework.
+* book.js, Book controller, handles book functionality, adding, reading, searching.
+* bootstrap.min.js, BootStrap framework functions.
+* html5shiv.js, support for older versions of IE.
+* jquery.min.js, jQuery functions.
+* user.js, User controller, handles login and user functionality, registration, login and logout.
 
 ##### /php
 * book.php    
@@ -34,6 +39,13 @@
 * dbase.php    
   Creates the Dbase Class,  performs all database queries.  Inhertied by Book & Student Classes.
 * register.php
+  Called by register.html & handles JSON calls.  Creates Student Object to register student
 * settings.php     
   The basic database connection variables. (Host, User, Password & Database)
 * student.php
+  Create's the Student Class object
+   
+   
+##### /tests
+* StudentTest.php   
+  Unit Test for the PHP Student Class

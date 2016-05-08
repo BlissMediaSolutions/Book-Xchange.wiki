@@ -13,6 +13,16 @@ __2)__	Click on the Button across the top, marked `SQL`
 
 [[resources/PHPMyAdmin1.jpg]]
    
-__3)__  Open your SQL Script, & Copy all the Script
+__3)__  Open your SQL Script, and Copy all the Script, and paste it into PHPMyAdmin as shown.
+   
+[[resources/PHPMyAdmin2.jpg]]
 
-__4)__
+__4)__  Click on the button marked `Go` in the bottom right hand corner
+   
+[[resources/PHPMyAdmin3.jpg]]
+   
+__5)__  Assuming there were no bugs in the SQL Script, then it should have successfully run, and given you a screen like that above.
+   
+__6)__  To confirm your Book-Xchange Database was created successfully, click on the button marked `Databases`, and you should now see one named _BOOKXCHANGE_
+   
+[[resources/PHPMyAdmin4.jpg]]

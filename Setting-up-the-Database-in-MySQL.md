@@ -3,8 +3,16 @@ The SQL Script for this Project assumes the use of MySQL or MariaDB as the Datab
 These instructions assume that PHPMyAdmin is set-up & working on the Server, and are provided from the aspect of utilizing the LAMP Stack Virtual Appliance.    
    
   
-__1)__	Open up PHPMyAdmin with your web browser. Just go to the IP Address of your LAMP Stack followed by phpmyadmin;    `http://192.168.x.x/phpmyadmin`   
+__1)__	Open up PHPMyAdmin with your web browser. Just go to the IP Address of your LAMP Stack followed by phpmyadmin;    `http://192.168.x.x/phpmyadmin` enter your username & password, and click on `Go`   
   - [ ] Username = root     
   - [ ] Password = ……………… _(the password you entered)_       
-   
+
 [[resources/PHPMyAdmin.jpg]]
+   
+__2)__	Click on the Button across the top, marked `SQL`
+
+[[resources/PHPMyAdmin1.jpg]]
+   
+__3)__  Open your SQL Script, & Copy all the Script
+
+__4)__

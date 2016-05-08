@@ -29,6 +29,7 @@ The Book Xchange
 - [[Sequence Diagram (Frontend)]]
 - [[Development Timeline / Gantt Chart]]
 - [[Setting up a LAMP Stack for Development]]
+- [[Setting up the Database in MySQL]]
 - Unit Testing 
    * [[Front-End Unit Testing]]
    * [[Back-End Unit Testing]]

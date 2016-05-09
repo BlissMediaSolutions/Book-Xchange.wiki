@@ -22,14 +22,17 @@ The Book Xchange
 
 - [[File Listing & Descriptions]]
 - [[Assets]]
-- [[Technology Stack Diagram]]
-- [[MVC (Model View Controller) Diagram]]
-- [[Wire Frame diagrams]]
-- [[Sequence Diagram (Frontend)]]
-- [[UML Diagram (Backend)]]
 - [[Development Timeline / Gantt Chart]]
-- [[Setting up a LAMP Stack for Development]]
-- [[Setting up the Database in MySQL]]
-- Unit Testing 
+- **Platform Models**
+   * [[Technology Stack Diagram]]
+   * [[MVC (Model View Controller) Diagram]]
+- **Software Models**
+   * [[Wire Frame diagrams]]
+   * [[Sequence Diagram (Frontend)]]
+   * [[UML Diagram (Backend)]]
+- **Developer Tools**
+   * [[Setting up a LAMP Stack for Development]]
+   * [[Setting up the Database in MySQL]]
+- **Unit Testing** 
    * [[Front-End Unit Testing]]
    * [[Back-End Unit Testing]]

@@ -7,10 +7,14 @@
 * license.md   
   The license under which the code is made available. (GPL2)
 * login.html
+* phpunit.xml   
+  Used by PHPUnit Framework to run Unit Tests
 * ReadMe.md   
   ReadMe file for the Project's Repo on GitHub
 * register.html
 * sell.html
+* .travis.yml   
+  Used by Travis CI for build process
 
 #####/css
 * bootstrap.css
@@ -55,3 +59,5 @@
 ##### /tests
 * StudentTest.php   
   Unit Test for the PHP Student Class
+* BookTest.php
+  Unit Test for the PHP Book Class

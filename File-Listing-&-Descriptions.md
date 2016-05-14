@@ -8,7 +8,7 @@
   The license under which the code is made available. (GPL2)
 * login.html
 * phpunit.xml   
-  Used by PHPUnit Framework to run Unit Tests
+  Used by Travis CI to run Unit Tests
 * ReadMe.md   
   ReadMe file for the Project's Repo on GitHub
 * register.html
@@ -61,3 +61,7 @@
   Unit Test for the PHP Student Class
 * BookTest.php
   Unit Test for the PHP Book Class
+* StudentDbaseTest.php   
+  Unit Testing the database calls of the Student class.
+* phpunit.xml   
+  Used for Unit Testing the Database on the LAMP stack.

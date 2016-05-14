@@ -59,7 +59,7 @@
 ##### /tests
 * StudentTest.php   
   Unit Test for the PHP Student Class
-* BookTest.php
+* BookTest.php   
   Unit Test for the PHP Book Class
 * StudentDbaseTest.php   
   Unit Testing the database calls of the Student class.

@@ -26,6 +26,7 @@ The Book Xchange
 - **Platform Models**
    * [[Technology Stack Diagram]]
    * [[MVC (Model View Controller) Diagram]]
+   * [[Database Scheme Diagram]]
 - **Software Models**
    * [[Wire Frame diagrams]]
    * [[Sequence Diagram (Frontend)]]

@@ -7,6 +7,7 @@
 Download Node.js from the official site.   
     
 ###### Setup
-`#From root directory of repository.`
-
-`karma start karma.conf.js`
+```
+#From root directory of repository.
+karma start karma.conf.js
+```

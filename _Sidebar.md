@@ -29,7 +29,7 @@ The Book Xchange
    * [[Database Schema Diagram]]
 - **Software Models**
    * [[Wire Frame diagrams]]
-   * [[Sequence Diagram (Frontend)]]
+   * [[UML Diagram (Frontend)]]
    * [[UML Diagram (Backend)]]
 - **Developer Tools**
    * [[Setting up a LAMP Stack for Development]]

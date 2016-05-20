@@ -6,7 +6,7 @@
 ###### Installation (Chrome) using Windows:   
 Download Node.js from the official site.   
     
-###### Setup
+###### Running Tests
 ```
 #From root directory of repository.
 karma start karma.conf.js

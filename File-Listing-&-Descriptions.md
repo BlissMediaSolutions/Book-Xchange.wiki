@@ -2,19 +2,27 @@
   
 ###
 * account.html
+  Account information and user profile page.
 * buy.html
+  Buy/Search page.
 * index.html
+  Home page.
 * license.md   
   The license under which the code is made available. (GPL2)
 * login.html
+  Page where users can log in.
 * phpunit.xml   
   Used by Travis CI to run Unit Tests
 * ReadMe.md   
   ReadMe file for the Project's Repo on GitHub
 * register.html
+  Page where users may register.
 * sell.html
+  Page where users may list their books.
 * .travis.yml   
   Used by Travis CI for build process
+* karma.conf.js
+Configuration for the front-end unit testing.
 
 #####/css
 * bootstrap.css
@@ -65,3 +73,10 @@
   Unit Testing the database calls of the Student class.
 * phpunit.xml   
   Used for Unit Testing the Database on the LAMP stack.
+
+#####/node_modules
+Contains various node.js dependencies and files used for front-end unit testing.
+
+#####/img
+* header.jpg
+Header image shown on the home page.

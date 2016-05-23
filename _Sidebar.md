@@ -21,7 +21,6 @@ The Book Xchange
 ***
 
 - [[File Listing & Descriptions]]
-- [[Assets]]
 - [[Development Timeline / Gantt Chart]]
 - **Platform Models**
    * [[Technology Stack Diagram]]

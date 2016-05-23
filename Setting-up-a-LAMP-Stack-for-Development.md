@@ -73,12 +73,20 @@ __17)__	After the installation is completed, we will need to add PHPMyAdmin to t
    
 [[resources/Sudo Nano.jpg]]   
    
-__18)__	Now you will have the Apache configuration file open, search thru till you find the listings for _Includes_, and type:   
+__18)__ We'll now install PHP5-dev to allow the compiling of PHP modules.  From Bash type:   
+`sudo apt-get install php5-dev`   
+   
+__19)__ We'll now install XDebug, an addition required for Code Coverage reporting from PHPUnit.  From Bash type:   
+`pecl install xdebug`   
+The reference to XDebug also needs to be added to the php.ini configuration file;   
+`zend_extension="/usr/local/php/modules/xdebug.so"`   
+
+__20)__	Now you will have the Apache configuration file open, search thru till you find the listings for _Includes_, and type:   
 `Include /etc/phpmyadmin/apache.conf` then press Ctrl-X, to save and quit nano.   
 
-__19)__	Now restart the Apache service.  At the Bash Cursor type `sudo service apache2 restart` and hit enter.
+__21)__	Now restart the Apache service.  At the Bash Cursor type `sudo service apache2 restart` and hit enter.
    
-__20)__	To access PHPMyAdmin, with your web browser, just go to the IP Address of your LAMP Stack followed by phpmyadmin;    `http://192.168.x.x/phpmyadmin`   
+__22)__	To access PHPMyAdmin, with your web browser, just go to the IP Address of your LAMP Stack followed by phpmyadmin;    `http://192.168.x.x/phpmyadmin`   
   - [ ] Username = root     
   - [ ] Password = ……………… _(the password you entered)_       
    

@@ -3,7 +3,7 @@ Development and Testing of the project will be done on a TurnKey LAMP Stack Virt
 ##### - Note: This assumes familiarity & understanding with either VMware ESXi/Workstation/Player or Oracle Virtual Box.
 
 __1)__	Firstly download the TurnKey LAMP Appliance (ova file) from here;   
-https://www.turnkeylinux.org/download?file=turnkey-lamp-14.0-jessie-amd64.ova   
+https://www.turnkeylinux.org/download?file=turnkey-lamp-14.1-jessie-amd64.ova  
 (this should be supported/compatible with VMWare or VirtualBox)
 
 As this is a ‘Virtual Appliance’, you just need to ‘Open’ it (the Debain OS is preinstalled), with your Virtualization software.
